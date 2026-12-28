@@ -20,6 +20,10 @@ You will present your finished project to the class, live over Zoom: the thing y
 
 **Slides.** Use them, and upload them before your slot. Slides that are not uploaded lose 10% of the presentation grade. Include at least one diagram of how the thing works (a block diagram, schematic, flow chart, or drawing, made with software) and a plot or table of your test results. Figures need axis labels with units, legibility at screen size, readability in grayscale, and no chart junk.
 
+**You're graded on what you present that day.** If you finish or fix something afterward, put it in your [final report](project-specification.html).
+
+**Signing up, and the video option.** Everyone signs up for a presentation slot in Moodle. If you'd rather make a video, or can't present live, email me before your slot so I know you won't be presenting in class. Same six minutes and same grading: one take, you on camera, your slides, and the project working. Put an unlisted YouTube link and your slides in Moodle. I'll email you two questions to answer, and your answers count for 10 of the 20 delivery points. The dates are in the [syllabus](syllabus.html).
+
 **How it's graded**
 
 | Criterion | Full | Most | Some | Little |

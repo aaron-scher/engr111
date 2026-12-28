@@ -7,7 +7,7 @@ layout: default
 
 Instructor: Dr. Scher
 
-[Syllabus, Fall 2026](syllabus.html)
+[Syllabus, Winter 2027](syllabus.html)
 
 ## Homework
 

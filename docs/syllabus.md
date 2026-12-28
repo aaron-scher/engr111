@@ -1,15 +1,15 @@
 ---
-title: "ENGR-111 Syllabus, Fall 2026"
+title: "ENGR-111 Syllabus, Winter 2027"
 layout: default
 ---
 
 # ENGR-111 Introduction to Engineering
 
-**Clackamas Community College · Fall 2026 · Section 01 · 3 credits · Online, live sessions**
+**Clackamas Community College · Winter 2027 · Section 01 · 3 credits · Online, live sessions**
 
 **Instructor:** Dr. Scher · aaron.scher@clackamas.edu
 
-**Class meetings:** Monday and Wednesday, 8:30 to 9:50 AM Pacific, on Zoom. The Zoom link is in Moodle. First session Monday, September 28. Final session Wednesday, December 9, **8:00 to 9:50** (note the earlier start).
+**Class meetings:** Monday and Wednesday, 8:30 to 9:50 AM Pacific, on Zoom. The Zoom link is in Moodle. First session Monday, January 4. Final session Wednesday, March 17, **8:00 to 9:50** (note the earlier start).
 
 **Office hours:** Monday and Wednesday, 9:50 to 10:20 AM Pacific, by appointment. Email me before class and I will stay on the class Zoom after the session. When class ends early, I stay on until 9:50 for anyone with questions, no appointment needed.
 
@@ -62,7 +62,7 @@ Every in-class work counts; nothing is dropped. There are no quizzes or exams.
 
 **How assignments are graded.** Homework and in-class work are graded on the quality of your thinking and on good-faith effort. I want to see that you are engaging with the material and learning from it: answers at the college level, backed up by your reading, your numbers, or your reasoning. Work that is thin gets partial credit: questions skipped, a list with nothing behind it, or a post that could have been written without doing the reading or the activity.
 
-In-class work is done in groups during the session. The group agrees on one answer and every member submits that same answer, with everyone's names on it. I expect every member of the group to contribute. Everyone in the group gets the same score; if you do not submit, you get no credit for that session. Times given for in-class work are approximate; I set the clock in the session. Some days we come back together after the rooms close and go through the answers; I will tell you in the session whether we are doing that, so be ready to speak for your group. In-class work cannot be made up, because it is group work done live; that is the attendance policy.
+In-class work is done in groups during the session. The group agrees on one answer and every member submits that same answer, with everyone's names on it. I expect every member of the group to contribute. Everyone in the group gets the same score; if you do not submit, you get no credit for that session. Times given for in-class work are approximate; I set the clock in the session. Some days we come back together after the rooms close and go through the answers; I will tell you in the session whether we are doing that, so be ready to speak for your group. In-class work is group work done live; that is the attendance policy. If you miss an in-class activity, you can make up one per term, using the In-Class Work Makeup assignment in Moodle. After that, a missed session is a zero.
 
 The two Conversation Assignments (the adviser meeting and the informational interview) are worth more and have one extra rule: no meeting, no credit.
 
@@ -70,7 +70,7 @@ The project pieces and the final paper are graded on the rubric shown with each 
 
 **Late work.** Work up to a week late loses 20%. After a week, it's a zero. After the term is over, it's a zero; I will not grade anything after the term ends. You don't need to tell me why something is late.
 
-Three things work differently. In-class work: the box closes for good the night after the session, because it is group work done live. The presentation: your slot is your slot. The final report: the due date is final, because grades are due. One consequence worth knowing: a late proposal follows the normal rule, but my feedback on it will not be back in time for the checkpoint session.
+Three things work differently. In-class work: the box closes the night after the session, because it is group work done live; the one makeup is described under Grading. The presentation: you present in your slot or send a video instead; see Presentations below. The final report: the due date is final, because grades are due. One consequence worth knowing: a late proposal follows the normal rule, but my feedback on it will not be back in time for the checkpoint session.
 
 ## Using AI
 
@@ -109,48 +109,59 @@ Anything beyond that is covered by CCC's Student Code of Conduct, which defines 
 
 ## Important dates
 
-- Monday, September 28: first session
-- Sunday, October 11: last day to drop with a refund
-- Wednesday, November 11: college closed, no session
-- Friday, November 20: last day to drop with a W
-- Thursday and Friday, November 26 and 27: college closed. **Wednesday, November 25 is a normal session**
-- Friday, December 4: last day to change grading option; last day of instruction
-- Wednesday, December 9, **8:00 AM**: final session
-- Friday, December 11: project final report due
+- Monday, January 4: first session
+- Sunday, January 17: last day to drop with a refund
+- Monday, January 18: college closed, no session
+- Monday, February 15: college closed, no session
+- Friday, February 26: last day to drop with a W
+- Wednesday, March 10: last regular session
+- Friday, March 12: last day to change grading option
+- Monday, March 15: no session (final week)
+- Wednesday, March 17, **8:00 AM**: final session
+- Friday, March 19: project final report due
+
+## Presentations
+
+Presentations run across three sessions: Monday, March 8, Wednesday, March 10, and Wednesday, March 17. Everyone signs up for a slot in Moodle. Your slides are due before you present, and you're graded on what you present that day. If you finish or fix something afterward, put it in your final report.
+
+If you'd rather make a video, or can't present live, email me before your slot so I know you won't be presenting in class. Same six minutes and same grading: one take, you on camera, your slides, and the project working. Put an unlisted YouTube link and your slides in the presentation assignment in Moodle by Wednesday, March 17, 8:00 AM Pacific. I'll email you two questions by Thursday night, March 18. Reply by Friday, March 19, 11:59 PM Pacific. Your answers count for 10 of the 20 delivery points. If you don't reply, you lose those 10 points.
+
+A video that comes in after March 17, 8:00 AM loses 20%, and I can't accept one after Friday, March 19. If you miss your slot without emailing me first, you can still send a video, and it loses 20%.
 
 ## Schedule
 
-Lectures are numbered by session; the Wednesdays without a lecture are in-class work only. Assignments are due at 11:59 PM Pacific on the day shown. Submit your in-class work before the session ends; the box stays open until 11:59 PM that night in case your room runs long. Presentations run across three sessions, November 30, December 2, and December 9; the groups are assigned in Moodle.
+The lecture numbers match the slide decks, so a few numbers are skipped. Some Wednesdays have no lecture and are in-class work only. Assignments are due at 11:59 PM Pacific on the day shown. Submit your in-class work before the session ends; the box stays open until 11:59 PM that night in case your room runs long.
 
 | Date | Lecture | In class | Due |
 |:--|:--|:--|:--|
-| Mon Sep 28 | [1 · What Is Engineering?](lectures/lecture-01-what-is-engineering.pdf) |  |  |
-| Wed Sep 30 | [2 · The Engineering Disciplines](lectures/lecture-02-the-engineering-disciplines.pdf) | [In-Class Work 1: Who Built This?](class-work-who-built-this.html) · [the project is introduced](project-overview.html) |  |
-| Fri Oct 2 |  |  | [Homework 1](homework-about-you.html) · [Homework 2](homework-career-numbers.html) |
-| Mon Oct 5 | [3 · The Engineering Design Process](lectures/lecture-03-the-engineering-design-process.pdf) |  | [Conversation 1](homework-meet-an-adviser.html) · [Conversation 2](homework-informational-interview.html) open |
-| Wed Oct 7 | [4 · Defining the Problem](lectures/lecture-04-defining-the-problem.pdf) | [In-Class Work 2: From a Vague Wish to a Real Specification](class-work-vague-wish-to-specification.html) |  |
-| Fri Oct 9 |  |  | [Homework 3](reflection-which-engineering.html) |
-| Mon Oct 12 | [5 · Criteria, Constraints, and Decision Matrices](lectures/lecture-05-criteria-constraints-and-decision-matrices.pdf) |  | [Project: Topic](project-topic.html) |
-| Wed Oct 14 | [6 · Keys to Success in Engineering Study](lectures/lecture-06-keys-to-success-in-engineering-study.pdf) | [In-Class Work 3: Decision Matrix](class-work-decision-matrix.html) |  |
-| Fri Oct 16 |  |  | [Homework 4](reflection-keys-to-success.html) |
-| Mon Oct 19 | [7 · How People Learn](lectures/lecture-07-how-people-learn.pdf) |  |  |
-| Wed Oct 21 | [8 · Job Functions and the Technology Team](lectures/lecture-08-job-functions-and-the-technology-team.pdf) | [In-Class Work 4: Job Functions](class-work-job-functions.html) · open half hour |  |
-| Fri Oct 23 |  |  | [Homework 5](reflection-how-you-learn.html) |
-| Mon Oct 26 | [9 · Unit Conversions and Dimensional Analysis](lectures/lecture-09-unit-conversions-and-dimensional-analysis.pdf) |  | [Project: Proposal](project-proposal.html) |
-| Wed Oct 28 | [10 · A Common Basis](lectures/lecture-10-a-common-basis.pdf) | [In-Class Work 5: A Common Basis](class-work-common-basis.html) |  |
-| Mon Nov 2 | [11 · Transfer, Advising, and Your Educational Plan](lectures/lecture-11-transfer-advising-and-your-educational-plan.pdf) |  | [Conversation 2](homework-informational-interview.html) |
-| Wed Nov 4 | none | [In-Class Work 6: Project Checkpoint](class-work-project-checkpoint.html) · open half hour |  |
-| Mon Nov 9 | [13 · Ethics and Professional Licensure](lectures/lecture-13-ethics-and-professional-licensure.pdf) |  |  |
-| Wed Nov 11 | College closed |  |  |
-| Fri Nov 13 |  |  | [Homework 6](reflection-ethics.html) |
-| Mon Nov 16 | [14 · Estimation, Measurement, and Error](lectures/lecture-14-estimation-measurement-and-error.pdf) |  | [Conversation 1](homework-meet-an-adviser.html) · [Measure and Plot Assignment 1](homework-measure-convert-plot.html) opens |
-| Wed Nov 18 | none | [In-Class Work 7: Project Build Status and Risk](class-work-build-status.html) · open half hour | [Project: Final Report](project-specification.html) opens |
-| Fri Nov 20 |  |  | [Final paper: Design Your Process](final-paper.html) |
-| Mon Nov 23 | [16 · Presenting Technical Information](lectures/lecture-16-presenting-technical-information.pdf) |  |  |
-| Wed Nov 25 | none | [In-Class Work 8: Project Presentation Dry Run](class-work-presentation-dry-run.html) · open half hour |  |
-| Mon Nov 30 | none | **[Project presentations and demos, Group A](project-presentation-and-demo.html)** | [Measure and Plot Assignment 1](homework-measure-convert-plot.html) |
-| Wed Dec 2 | none | **[Project presentations and demos, Group B](project-presentation-and-demo.html)**, six minutes plus questions each | [Slides, before your slot](project-presentation-and-demo.html) |
-| Wed Dec 9, 8:00 | none | **[Project presentations and demos, Group C](project-presentation-and-demo.html)** | [Slides, before your slot](project-presentation-and-demo.html) |
-| Fri Dec 11 |  |  | [Project: Final Report](project-specification.html) |
+| Mon Jan 4 | [1 · What Is Engineering?](lectures/lecture-01-what-is-engineering.pdf) |  |  |
+| Wed Jan 6 | [2 · The Engineering Disciplines](lectures/lecture-02-the-engineering-disciplines.pdf) | [In-Class Work 1: Who Built This?](class-work-who-built-this.html) · [the project is introduced](project-overview.html) |  |
+| Fri Jan 8 |  |  | [Homework 1](homework-about-you.html) · [Homework 2](homework-career-numbers.html) |
+| Mon Jan 11 | [3 · The Engineering Design Process](lectures/lecture-03-the-engineering-design-process.pdf) |  | [Conversation 1](homework-meet-an-adviser.html) · [Conversation 2](homework-informational-interview.html) open |
+| Wed Jan 13 | [4 · Defining the Problem](lectures/lecture-04-defining-the-problem.pdf) | [In-Class Work 2: From a Vague Wish to a Real Specification](class-work-vague-wish-to-specification.html) |  |
+| Fri Jan 15 |  |  | [Homework 3](reflection-which-engineering.html) |
+| Mon Jan 18 | College closed |  |  |
+| Tue Jan 19 |  |  | [Project: Topic](project-topic.html) |
+| Wed Jan 20 | [5 · Criteria, Constraints, and Decision Matrices](lectures/lecture-05-criteria-constraints-and-decision-matrices.pdf) | [In-Class Work 3: Decision Matrix](class-work-decision-matrix.html) |  |
+| Mon Jan 25 | [6 · Keys to Success in Engineering Study](lectures/lecture-06-keys-to-success-in-engineering-study.pdf) · [7 · How People Learn](lectures/lecture-07-how-people-learn.pdf) |  |  |
+| Wed Jan 27 | [8 · Job Functions and the Technology Team](lectures/lecture-08-job-functions-and-the-technology-team.pdf) | [In-Class Work 4: Job Functions](class-work-job-functions.html) · open half hour |  |
+| Fri Jan 29 |  |  | [Homework 4](reflection-keys-to-success.html) |
+| Mon Feb 1 | [9 · Unit Conversions and Dimensional Analysis](lectures/lecture-09-unit-conversions-and-dimensional-analysis.pdf) |  | [Project: Proposal](project-proposal.html) |
+| Wed Feb 3 | [10 · A Common Basis](lectures/lecture-10-a-common-basis.pdf) | [In-Class Work 5: A Common Basis](class-work-common-basis.html) |  |
+| Fri Feb 5 |  |  | [Homework 5](reflection-how-you-learn.html) |
+| Mon Feb 8 | [11 · Transfer, Advising, and Your Educational Plan](lectures/lecture-11-transfer-advising-and-your-educational-plan.pdf) |  | [Conversation 2](homework-informational-interview.html) |
+| Wed Feb 10 | none | [In-Class Work 6: Project Checkpoint](class-work-project-checkpoint.html) · open half hour |  |
+| Mon Feb 15 | College closed |  |  |
+| Wed Feb 17 | [13 · Ethics and Professional Licensure](lectures/lecture-13-ethics-and-professional-licensure.pdf) |  |  |
+| Fri Feb 19 |  |  | [Homework 6](reflection-ethics.html) |
+| Mon Feb 22 | [14 · Estimation, Measurement, and Error](lectures/lecture-14-estimation-measurement-and-error.pdf) |  | [Conversation 1](homework-meet-an-adviser.html) · [Measure and Plot Assignment 1](homework-measure-convert-plot.html) opens |
+| Wed Feb 24 | none | [In-Class Work 7: Project Build Status and Risk](class-work-build-status.html) · open half hour | [Project: Final Report](project-specification.html) opens |
+| Fri Feb 26 |  |  | [Final paper: Design Your Process](final-paper.html) |
+| Mon Mar 1 | [16 · Presenting Technical Information](lectures/lecture-16-presenting-technical-information.pdf) |  |  |
+| Wed Mar 3 | none | [In-Class Work 8: Project Presentation Dry Run](class-work-presentation-dry-run.html) · open half hour |  |
+| Mon Mar 8 | none | **[Project presentations and demos](project-presentation-and-demo.html)**, six minutes plus questions each | [Measure and Plot Assignment 1](homework-measure-convert-plot.html) · [Slides, before your slot](project-presentation-and-demo.html) |
+| Wed Mar 10 | none | **[Project presentations and demos](project-presentation-and-demo.html)** | [Slides, before your slot](project-presentation-and-demo.html) |
+| Wed Mar 17, 8:00 | none | **[Project presentations and demos](project-presentation-and-demo.html)** | [Slides, before your slot](project-presentation-and-demo.html) · videos, by 8:00 AM |
+| Fri Mar 19 |  |  | [Project: Final Report](project-specification.html) |
 
 This schedule and syllabus are subject to revision at the instructor's discretion; changes are announced in Moodle.
